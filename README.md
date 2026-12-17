@@ -1,8 +1,8 @@
 # Simplified Survey Campaign Builder
 
-Configure a survey campaign from **Content** and **Styling** tabs and watch a **live mobile preview** update on every keystroke (no save button, no refresh).
+Configure a survey campaign from 'Content' and 'Styling' tabs and watch a 'live mobile preview' update on every keystroke.
 
-**Live demo:** _add your Vercel / Netlify URL here_
+Live demo: https://surveycampaign.onrender.com/
 
 ## Setup
 ```bash
@@ -38,5 +38,3 @@ One `cfg` object lives in `App`. Both tabs write to it with `set('path.to.value'
 - Styling: appearance, backdrop, delay, title/subtitle, option layouts (radio, checkbox, filled, alternative), selected/unselected/comment boxes, CTA, cross button (4 styles + custom icon), thank-you page
 - Export the config as JSON
 
-## Deploy (Vercel)
-Import the GitHub repo → framework preset **Vite** → Deploy. (Netlify: build `npm run build`, publish `dist`.)
